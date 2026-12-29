@@ -1,0 +1,36 @@
+# Blender artifacts (binaries stay local; see SCENES.md)
+*.blend
+*.blend1
+*.blend2
+*.blend@
+*.vdb
+*.npz
+*.npy
+*.exr
+*.hdr
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.glb
+*.fbx
+*.obj
+
+# Python / JS / OS
+__pycache__/
+*.py[cod]
+*.so
+node_modules/
+dist/
+cache/
+frames/
+renders/
+preview/
+volumes/
+fire/
+pylib/
+analysis/
+.DS_Store
